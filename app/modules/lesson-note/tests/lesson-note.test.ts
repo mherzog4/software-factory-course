@@ -49,4 +49,17 @@ describe("describeNoteDraft", () => {
     expect(draft.overLimit).toBe(true);
     expect(draft.canSave).toBe(false);
   });
+
+  it("is saved when the text differs from the saved note only by surrounding whitespace, which the save trims", () => {
+    const draft = describeNoteDraft("Remember unions\n", "Remember unions");
+    expect(draft.status).toBe("saved");
+    expect(draft.canSave).toBe(false);
+  });
+
+  it("counts the text the save would keep, not surrounding whitespace", () => {
+    const draft = describeNoteDraft(` ${"a".repeat(MAX_NOTE_LENGTH)}\n`, null);
+    expect(draft.length).toBe(MAX_NOTE_LENGTH);
+    expect(draft.overLimit).toBe(false);
+    expect(draft.canSave).toBe(true);
+  });
 });
