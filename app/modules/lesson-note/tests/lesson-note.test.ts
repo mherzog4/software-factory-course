@@ -13,7 +13,7 @@ describe("describeNoteDraft", () => {
     });
   });
 
-  it("is unsaved and can be saved once the learner types a first note", () => {
+  it("is unsaved and can be saved once the Student types a first note", () => {
     const draft = describeNoteDraft("Generics are like parameters", null);
     expect(draft.status).toBe("unsaved");
     expect(draft.canSave).toBe(true);
@@ -26,7 +26,7 @@ describe("describeNoteDraft", () => {
     expect(draft.canSave).toBe(false);
   });
 
-  it("is unsaved after the learner edits a saved note", () => {
+  it("is unsaved after the Student edits a saved note", () => {
     const draft = describeNoteDraft("Remember unions!", "Remember unions");
     expect(draft.status).toBe("unsaved");
     expect(draft.canSave).toBe(true);
