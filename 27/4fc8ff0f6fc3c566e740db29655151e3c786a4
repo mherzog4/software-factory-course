@@ -1,0 +1,31 @@
+scripts/check-file-tokens.js
+  s_b32ad079aa2898::t_ea941c59748f2b 25-40,49-50,52-61,63-67,71-79,81-82
+  s_b32ad079aa2898::t_3e9558d912c59d 105-106
+  s_b32ad079aa2898::t_4aaa2ae264c3f7 4-7,9
+  s_b32ad079aa2898::t_dc4579549dae70 68-70
+.sandcastle/agent-workflows/review/review.ts
+  s_b32ad079aa2898::t_dc4579549dae70 45-47
+  s_b32ad079aa2898::t_5dca37f19bc772 38-44,48-53,59-60
+.github/workflows/agent-review.yml
+  s_b32ad079aa2898::t_aae6d2589f1351 292,296-299
+  s_b32ad079aa2898::t_f3157ebfa47976 301-306
+  s_b32ad079aa2898::t_4401d02cec7708 300
+.github/workflows/agent-implement.yml
+  s_b32ad079aa2898::t_538face73a4162 261-268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "274fc8ff0f6fc3c566e740db29655151e3c786a4",
+  "prompts": {},
+  "sessions": {
+    "s_b32ad079aa2898": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b0a806ba-c106-439c-89dc-a7ddf24803e6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mherzog4 <matthewherzog4@gmail.com>"
+    }
+  }
+}
